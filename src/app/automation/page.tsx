@@ -2,7 +2,7 @@ export default function AutomationPage() {
     return (
         <div className="container mx-auto py-12 px-4">
             <h1 className="text-4xl font-bold mb-8">Automation Projects</h1>
-            <p className="text-lg text-gray-500 mb-8">Showcasing workflows, bots, and tools I've built to save time.</p>
+            <p className="text-lg text-gray-500 mb-8">Showcasing workflows, bots, and tools I&apos;ve built to save time.</p>
 
             <div className="space-y-6">
                 {[1, 2, 3].map((item) => (

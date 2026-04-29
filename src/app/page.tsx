@@ -5,10 +5,10 @@ export default function Home() {
     <div className="container mx-auto py-20 px-4">
       <section className="max-w-3xl mx-auto text-center mb-24">
         <h1 className="text-5xl font-extrabold tracking-tight mb-6">
-          Hi, I'm Joel
+          Hi, I&apos;m Joel
         </h1>
         <p className="text-xl text-gray-600 dark:text-gray-400 mb-8 leading-relaxed">
-          Welcome to my digital space. I'm passionate about capturing moments, understanding data (especially coffee), and automating the mundane.
+          Welcome to my digital space. I&apos;m passionate about capturing moments, understanding data (especially coffee), and automating the mundane.
         </p>
         <div className="flex flex-wrap gap-4 justify-center">
           <Link href="/photography" className="px-6 py-3 bg-black dark:bg-white text-white dark:text-black font-semibold rounded-lg hover:bg-gray-800 dark:hover:bg-gray-200 transition-colors">
